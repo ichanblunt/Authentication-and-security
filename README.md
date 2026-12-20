@@ -1,10 +1,11 @@
 # Authentication-and-security
 
-Requiring two factor authentication (Entra Admin Center) 
+Requiring two factor authentication (Entra Admin Center):
+
 Reason- It's important that tenants have secure account access. Authentication will limit threat-actors from accessing the organizations' information.  
 
 The first step is to find the conditional access tab to create a new policy. 
-<img width="812" height="812" alt="Screenshot 2026-12-20 131155" src="https://github.com/user-attachments/assets/79479e3d-c69c-4e07-ac70-9cd444321637" />
+<img width="1572" height="900" alt="Screenshot 2026-12-20 130040" src="https://github.com/user-attachments/assets/cf1e5fc5-c318-4b93-9205-273c68a5b706" />
 
 It's Important to make sure that break glass accounts and Entra sync accounts are excluded from any access policies. Break glass accounts are emergency accounts which can be used when all other admin accounts have been locked out. The directory sync service should be excluded as well as it is very important for account synchronization between the cloud and Active Directory, in hybrid environments. Including it could interfere with its processes.  
 <img width="812" height="812" alt="Screenshot 2026-12-20 131155" src="https://github.com/user-attachments/assets/23b29ec5-2581-4fcc-87f6-608ab5a299a3" />
